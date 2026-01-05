@@ -1,3 +1,3 @@
 # apnafolder
-this is my first git reposit0ry
+this is my first git repository
 auther.muhammad israr
